@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Generated lane-detection output / local test media
+lines.avi
+video.m4v
+
+# YOLOv5 run outputs
+runs/
+wandb/
+
+# Arduino / ESP32 build artifacts
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
